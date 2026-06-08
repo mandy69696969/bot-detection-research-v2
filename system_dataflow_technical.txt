@@ -1,0 +1,80 @@
+# Bot Detection System: Technical Dataflow Documentation
+
+This document describes the end-to-end dataflow of the bot detection system, from frontend telemetry collection to backend mitigation and persistent logging.
+
+---
+
+## 1. Data Capture (Frontend / SDK)
+**Component**: `static/sdk.js`
+1.  **Session Initialization**: Generates or retrieves a `bd_session_id` from `sessionStorage`.
+2.  **Telemetry Collection**:
+    *   **Environment**: Probes for `cdp_getter` (CDP leak), checks WebRTC/WebGL status, and queries browser permissions.
+    *   **Fingerprinting**: Captures Screen Resolution, Canvas Hash, GPU Renderer, User-Agent, and Hardware Concurrency.
+    *   **Behavioral Tracking**: Listens for `mousemove`, `click`, and `keydown`. Tracks interaction delays (time-to-first-click) and click uniformity (center-click streaks).
+    *   **Network Timing**: Uses `PerformanceObserver` to calculate gaps between resource requests.
+3.  **Transmission**: Sends a JSON payload via an asynchronous POST request to the `/api/collect` endpoint.
+
+---
+
+## 2. Ingestion & Validation (Backend API)
+**Component**: `api.py`
+1.  **Rate Limiting**: Checks the request frequency of the client's IP against `IP_COLLECT_HARD_LIMIT`. If exceeded, returns a `429 Rate Limit` immediately.
+2.  **Integrity Check**: Rejects requests with replayed or future-dated timestamps (outside a 60-second window).
+3.  **Data Routing**: Passes the validated payload to the **Ingestion Service**.
+
+---
+
+## 3. Normalization & Feature Extraction
+**Component**: `ingestion.py`
+1.  **Mapping**: Raw values are transformed into boolean or categorical "Detection Features."
+    *   *Example*: A resolution of `800x600` is mapped to `headless_screen: 1`.
+    *   *Example*: A click within 1px of an element center is mapped to `center_click_automation: 1`.
+2.  **Referrer Cleaning**: Normalizes page paths and identifies "Protected Pages" (sensitive data endpoints).
+
+---
+
+## 4. Signal Evaluation & Scoring
+**Components**: `signals.py`, `scoring_engine.py`
+1.  **Signal Categorization**:
+    *   **Structural**: Evaluates static environment features (CDP, Screen, Permissions).
+    *   **Behavioral**: Evaluates interaction trends over the session history.
+    *   **Consistency**: Checks for mismatches between User-Agent and hardware capabilities.
+2.  **Raw Scoring**: Each triggered signal adds "Raw Points" to a running total.
+3.  **Event Scoring**: The `ScoringEngine` applies a logistic formula:
+    `EventScore = 100 * (1 - exp(-0.02 * RawPoints))`
+    This results in a standardized risk value between 0 and 100 for the current event.
+
+---
+
+## 5. Strategic Decision Making
+**Component**: `decision_engine.py`
+1.  **Contextual Analysis**: Fetches the **Actor Profile** (historical data for this fingerprint) and the **Session History**.
+2.  **Aggregate Weighting**: Calculates the **Aggregate Score** using the following weights:
+    *   **Current Event Risk**: 55%
+    *   **Session History Risk**: 30%
+    *   **Actor Reputation**: 15%
+3.  **Classification**: Assigns a label based on the Aggregate Score:
+    *   **HUMAN**: 0 - 59
+    *   **SUSPICIOUS**: 60 - 79
+    *   **BOT**: 80 - 100
+4.  **Hard Overrides**: If specific "Hard" signals are present (like `cdp_getter`), the classification is forced to **BOT** regardless of the score.
+
+---
+
+## 6. Response Policy & Execution
+**Component**: `response_engine.py`
+1.  **Action Mapping**: Converts the classification into a technical mitigation protocol.
+    *   *Human* -> `ALLOW`
+    *   *Suspicious* -> `DELAY` (2s lag)
+    *   *High Risk Suspicious* -> `LIMIT_DATA` (Anonymized price/stock)
+    *   *Bot* -> `CHALLENGE` (Captcha)
+    *   *Persistent Bot* -> `TEMP_BLOCK` (15-min lockout) or `BLOCK` (403 Forbidden).
+2.  **Payload Generation**: Prepares the JSON response containing the action, reasons, and any required metadata (like a challenge URL).
+
+---
+
+## 7. Persistence & Analytics
+**Component**: `storage.py`, `session_manager.py`, `dashboard_service.py`
+1.  **Logging**: Every decision and raw event is appended to JSON files in the `/data` directory for later analysis.
+2.  **State Update**: Updates the in-memory session buffer with the latest scores and classification for future requests in the same session.
+3.  **Dashboard Export**: Aggregates the latest results for the Real-Time Dashboard and allows for CSV exports of detection logs.

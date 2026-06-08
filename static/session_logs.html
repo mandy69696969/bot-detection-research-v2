@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Meridian | Session Logs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="session-logs">
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html">Atlas Meridian</a>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="platform.html">Platform</a>
+                <a href="security.html">Security</a>
+                <a href="feeds.html">Data Room</a>
+                <a href="vendors.html">Exposure</a>
+                <a class="active" href="session_logs.html">Session Logs</a>
+            </nav>
+        </header>
+
+        <main class="page-grid">
+            <section class="content-block">
+                <p class="eyebrow">Backend state</p>
+                <h1>Current sessions and recent logs</h1>
+                <p class="lede">
+                    A clean view of all tracked sessions, their current classification, and the latest decision logs.
+                    This page is read-only and is meant for review and presentation.
+                </p>
+                <div class="cta-row">
+                    <button class="button" id="refreshLogs" type="button">Refresh</button>
+                    <a class="button ghost" href="/api/dashboard/logs?limit=100" target="_blank" rel="noreferrer">Open raw logs</a>
+                </div>
+            </section>
+
+            <section class="summary-row">
+                <article class="summary-card">
+                    <span class="summary-label">Sessions</span>
+                    <strong id="summarySessions">--</strong>
+                </article>
+                <article class="summary-card">
+                    <span class="summary-label">Suspicious</span>
+                    <strong id="summarySuspicious">--</strong>
+                </article>
+                <article class="summary-card">
+                    <span class="summary-label">Bot</span>
+                    <strong id="summaryBots">--</strong>
+                </article>
+                <article class="summary-card">
+                    <span class="summary-label">Recent logs</span>
+                    <strong id="summaryLogs">--</strong>
+                </article>
+            </section>
+
+            <section class="dashboard-section">
+                <div class="section-head">
+                    <div>
+                        <p class="panel-kicker">Live view</p>
+                        <h2>Sessions</h2>
+                    </div>
+                    <span class="section-note" id="sessionMeta">loading...</span>
+                </div>
+                <div class="log-grid" id="sessionGrid"></div>
+            </section>
+
+            <section class="dashboard-section">
+                <div class="section-head">
+                    <div>
+                        <p class="panel-kicker">Recent records</p>
+                        <h2>Logs</h2>
+                    </div>
+                    <span class="section-note" id="logMeta">loading...</span>
+                </div>
+                <div class="log-list" id="logList"></div>
+            </section>
+        </main>
+    </div>
+    <script src="session_logs.js"></script>
+</body>
+</html>

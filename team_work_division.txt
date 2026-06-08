@@ -1,0 +1,53 @@
+# Bot Detection Research v2: Logical Team Work Division
+
+To efficiently scale this project from a prototype (0) to a research-validated production system, the work is divided into two major disciplines: **The Core Logic & Data Engineer** and **The Collection & Verification Engineer**.
+
+---
+
+## Person A: Core Signal Research & Detection Infrastructure
+**Focus**: The "Brain" and "Skeleton" of the system.
+
+### 1. Architectural Foundation
+*   **System Design**: Developing the FastAPI framework, API schemas, and high-performance in-memory session management.
+*   **Ingestion Pipeline**: Building the `normalization` logic that converts messy raw browser data into clean detection features.
+
+### 2. Behavioral Research & Scoring
+*   **Signal R&D**: Researching and implementing the `cdp_getter` probe, GPU fingerprinting, and permission-denied detection logic.
+*   **Scoring Engine**: Designing the logistic normalization curve (Logistic-K) to prevent score saturation.
+*   **Decision Logic**: Building the three-pillared classification model (Event Risk vs. Session Risk vs. Actor Reputation).
+
+### 3. Data Persistence & Analytics
+*   **Storage Layer**: Designing the JSON-based logging system for high-throughput decision recording.
+*   **Analytics Export**: Developing CSV/JSON export tools for secondary research and model training.
+
+**Files Owned**: `api.py`, `ingestion.py`, `signals.py`, `scoring_engine.py`, `decision_engine.py`, `storage.py`, `session_manager.py`, `schemas.py`.
+
+---
+
+## Person B: Collection SDK, Response Engine & Verification
+**Focus**: The "Limbs" and "Shield" of the system.
+
+### 1. Frontend Collection SDK
+*   **Telemetry Engineering**: Building the `sdk.js` to capture mouse movements, click uniformity, network gaps, and browser capabilities without affecting page performance.
+*   **Anti-Bot Research**: Implementing techniques to detect common automation side-effects from the browser's perspective.
+
+### 2. Response & Mitigation Logic
+*   **Action Engine**: Developing the `ResponseEngine` to handle dynamic mitigation (Artificial Delays, Data Anonymization, and Proof-of-Work challenges).
+*   **Mitigation SDK**: Integrating the feedback loop where the frontend reacts to the backend's "Challenge" or "Block" signals.
+
+### 3. Bot Simulation & Benchmark Testing
+*   **Bot Runner Suites**: Developing Selenium and Zendriver scripts (`run_zendriver_bots.py`, etc.) to simulate hundreds of bot variants for system validation.
+*   **QA & Precision**: Tuning thresholds to reduce False Positives for human users while maintaining a high catch-rate for stealthy bots.
+
+### 4. Real-Time Dashboard & Monitoring
+*   **Dashboard Service**: Building the internal API for session monitoring.
+*   **Visualization**: Creating the real-time UI/UX for the "Log Monitor" and "Stats Page."
+
+**Files Owned**: `static/sdk.js`, `static/site.js`, `response_engine.py`, `run_zendriver_bots.py`, `run_selenium_site_probe.py`, `dashboard_service.py`, `nav_graph.py`, `observe_zendriver_traces.py`.
+
+---
+
+## Shared Responsibilities
+*   **Documentation**: Maintaining the [walkthrough.md] and technical strategy docs.
+*   **Security Review**: Auditing the system for flaws (e.g., replay attacks, signal spoofing).
+*   **Threshold Tuning**: Collaborating on the final "Golden Thresholds" based on simulation results.

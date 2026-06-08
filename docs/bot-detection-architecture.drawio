@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net" modified="2026-04-18T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="simple-architecture" name="Architecture">
+    <mxGraphModel dx="1434" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Bot Detection System Architecture" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=24;fontStyle=1;fontColor=#142126;" vertex="1" parent="1">
+          <mxGeometry x="40" y="24" width="420" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="System-level flow for user detection, decisioning, and protected data access" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#58656b;" vertex="1" parent="1">
+          <mxGeometry x="40" y="56" width="520" height="20" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="user" value="User Traffic&#xa;Human or Bot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8EE;strokeColor=#D5B67A;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="220" width="180" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="client" value="Web Client&#xa;Pages + Browser Telemetry" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3FBF9;strokeColor=#6DAFA7;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="210" width="220" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ingest" value="Signal Ingestion&#xa;Collect request context, interaction signals, and fingerprint data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F766E;fontSize=14;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="630" y="120" width="250" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="session" value="Session Context Layer&#xa;Build user history, navigation trail, and request memory" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F766E;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="630" y="250" width="250" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="risk" value="Risk Evaluation Engine&#xa;Combine structural, behavioral, and consistency signals into a risk score" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F766E;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="630" y="380" width="250" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="decision" value="Decision Layer&#xa;Classify as Human, Suspicious, or Bot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F766E;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="630" y="530" width="250" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="response" value="Adaptive Response Layer&#xa;Allow, Delay, Challenge, Limit, or Block" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7F7;strokeColor=#C46A7B;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="180" width="260" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="data" value="Protected Data Access Control&#xa;Use session depth and risk level before serving sensitive data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7F7;strokeColor=#C46A7B;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="340" width="260" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="observe" value="Observability and Storage&#xa;Persist events, decisions, and expose live monitoring" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7F7;strokeColor=#C46A7B;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="980" y="500" width="260" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="outcome" value="Application Outcome&#xa;Normal experience or restricted experience based on risk" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7F4FF;strokeColor=#8B7CC4;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="300" width="220" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" value="" style="endArrow=block;endFill=1;strokeColor=#142126;strokeWidth=2;" edge="1" parent="1" source="user" target="client">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="telemetry + requests" style="endArrow=block;endFill=1;strokeColor=#0F766E;strokeWidth=2;" edge="1" parent="1" source="client" target="ingest">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="" style="endArrow=block;endFill=1;strokeColor=#0F766E;strokeWidth=2;" edge="1" parent="1" source="ingest" target="session">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" value="" style="endArrow=block;endFill=1;strokeColor=#0F766E;strokeWidth=2;" edge="1" parent="1" source="session" target="risk">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" value="" style="endArrow=block;endFill=1;strokeColor=#0F766E;strokeWidth=2;" edge="1" parent="1" source="risk" target="decision">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e6" value="decision" style="endArrow=block;endFill=1;strokeColor=#C46A7B;strokeWidth=2;" edge="1" parent="1" source="decision" target="response">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" value="risk + session context" style="endArrow=block;endFill=1;strokeColor=#C46A7B;strokeWidth=2;" edge="1" parent="1" source="decision" target="data">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" value="events + metrics" style="endArrow=block;endFill=1;strokeColor=#C46A7B;strokeWidth=2;" edge="1" parent="1" source="session" target="observe">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e9" value="" style="endArrow=block;endFill=1;strokeColor=#8B7CC4;strokeWidth=2;" edge="1" parent="1" source="response" target="outcome">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" value="" style="endArrow=block;endFill=1;strokeColor=#8B7CC4;strokeWidth=2;" edge="1" parent="1" source="data" target="outcome">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="note1" value="Detection Pipeline" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#0F766E;" vertex="1" parent="1">
+          <mxGeometry x="675" y="80" width="160" height="20" as="geometry"/>
+        </mxCell>
+        <mxCell id="note2" value="Control and Enforcement" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#C46A7B;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="130" width="170" height="20" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

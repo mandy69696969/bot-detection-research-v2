@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Meridian | Pricing Signals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="pricing" data-dataset="pricing">
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html">Atlas Meridian</a>
+            <nav class="nav">
+                <a href="platform.html">Platform</a>
+                <a href="security.html">Security</a>
+                <a href="feeds.html">Feed Room</a>
+                <a href="pricing.html" class="active">Signals</a>
+                <a href="vendors.html">Exposure</a>
+                <a href="session_logs.html">Session Logs</a>
+            </nav>
+        </header>
+        <main class="data-layout">
+            <section class="content-block">
+                <p class="eyebrow">Protected signal sheet</p>
+                <h1>Strategic pricing movements</h1>
+                <p class="lede">Synthetic pricing data for the demo. The page is meant to feel like premium internal intelligence, not a toy endpoint.</p>
+            </section>
+            <aside class="risk-box" id="datasetRisk">
+                <p class="panel-kicker">API access risk</p>
+                <div class="panel-score" id="datasetScore">--</div>
+                <div class="panel-classification" id="datasetClassification">Pending</div>
+                <p class="panel-copy" id="datasetReasons">Waiting for dataset response.</p>
+            </aside>
+            <section>
+                <div class="section-head">
+                    <h2 id="datasetTitle">Loading signals</h2>
+                    <button class="button" id="reloadDataset">Reload data</button>
+                </div>
+                <div id="datasetDescription" class="dataset-description"></div>
+                <div class="data-grid" id="datasetRecords"></div>
+            </section>
+        </main>
+    </div>
+    <script src="sdk.js"></script>
+    <script src="site.js"></script>
+</body>
+</html>

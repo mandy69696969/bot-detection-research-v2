@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Meridian | Security</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="security">
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html">Atlas Meridian</a>
+            <nav class="nav">
+                <a href="platform.html">Platform</a>
+                <a href="security.html" class="active">Security</a>
+                <a href="feeds.html">Data Room</a>
+                <a href="vendors.html">Exposure</a>
+                <a href="session_logs.html">Session Logs</a>
+            </nav>
+        </header>
+        <main class="page-grid">
+            <section class="content-block">
+                <p class="eyebrow">Security posture</p>
+                <h1>Protected data should not look the same to a customer and to a scraper.</h1>
+                <p class="lede">This demo intentionally treats direct feed extraction as higher risk. A human path usually looks like: landing page, product context, security page, then a protected dataset.</p>
+            </section>
+            <section class="timeline">
+                <div class="timeline-step"><span>1</span><p>Browse public pages and establish session context.</p></div>
+                <div class="timeline-step"><span>2</span><p>Open a protected data room with a legitimate navigation trail.</p></div>
+                <div class="timeline-step"><span>3</span><p>Direct API hits with no context are limited or blocked.</p></div>
+            </section>
+        </main>
+    </div>
+    <script src="sdk.js"></script>
+    <script src="site.js"></script>
+</body>
+</html>

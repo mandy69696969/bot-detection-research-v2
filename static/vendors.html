@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Meridian | Vendor Exposure</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="vendors" data-dataset="vendors">
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="index.html">Atlas Meridian</a>
+            <nav class="nav">
+                <a href="platform.html">Platform</a>
+                <a href="security.html">Security</a>
+                <a href="feeds.html">Feed Room</a>
+                <a href="pricing.html">Signals</a>
+                <a href="vendors.html" class="active">Exposure</a>
+                <a href="session_logs.html">Session Logs</a>
+            </nav>
+        </header>
+        <main class="data-layout">
+            <section class="content-block">
+                <p class="eyebrow">Operational exposure</p>
+                <h1>Vendor exposure snapshot</h1>
+                <p class="lede">This view demonstrates the same backend rule: shallow or direct API consumption gets degraded data, while normal browsing keeps the response clean.</p>
+            </section>
+            <aside class="risk-box" id="datasetRisk">
+                <p class="panel-kicker">API access risk</p>
+                <div class="panel-score" id="datasetScore">--</div>
+                <div class="panel-classification" id="datasetClassification">Pending</div>
+                <p class="panel-copy" id="datasetReasons">Waiting for dataset response.</p>
+            </aside>
+            <section>
+                <div class="section-head">
+                    <h2 id="datasetTitle">Loading exposure table</h2>
+                    <button class="button" id="reloadDataset">Reload data</button>
+                </div>
+                <div id="datasetDescription" class="dataset-description"></div>
+                <div class="data-grid" id="datasetRecords"></div>
+            </section>
+        </main>
+    </div>
+    <script src="sdk.js"></script>
+    <script src="site.js"></script>
+</body>
+</html>

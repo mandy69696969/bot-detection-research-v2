@@ -1,0 +1,4400 @@
+{
+  "base_url": "http://localhost:8000",
+  "generated_at": 1780833119629,
+  "summary": {
+    "profiles_run": 6,
+    "flagged_bot": 1,
+    "flagged_suspicious": 5,
+    "score_60_plus": 6,
+    "average_final_score": 72.17
+  },
+  "results": [
+    {
+      "profile_id": "SWD-01",
+      "description": "Headed human baseline",
+      "headless": false,
+      "repeats": 1,
+      "final_session_id": "d6a55f18-fba8-4118-a280-9b84675154a6",
+      "final_score": 65,
+      "final_classification": "SUSPICIOUS",
+      "final_action": "DELAY",
+      "bot_probability_proxy": 0.65,
+      "risk_profile": {
+        "actor_average": 0,
+        "actor_reputation": 0,
+        "actor_session_count": 2,
+        "aggregate_score": 65,
+        "bot_events": 1,
+        "bot_sessions": 0,
+        "canvas_hash_reuse": 0,
+        "classification": "SUSPICIOUS",
+        "clean_streak": 1,
+        "consecutive_direct_entries": 0,
+        "current_event_classification": "BOT",
+        "direct_entry_penalty": 0,
+        "effective_current_score": 77,
+        "effective_rolling_average": 77,
+        "event_risk": 82,
+        "event_score": 68,
+        "forgiveness_credit": 0,
+        "hard_signal_count": 1,
+        "human_evidence": 0,
+        "human_tab_burst": false,
+        "protected_page_entries": 0,
+        "recovery_credit": 5,
+        "repeated_endpoint_hits": 0,
+        "repeated_high_risk": 1,
+        "rolling_average": 82,
+        "rolling_max": 82,
+        "session_risk": 65,
+        "soft_signal_count": 1,
+        "strong_signal_count": 1,
+        "suspicious_events": 1,
+        "suspicious_sessions": 0,
+        "window_size": 1
+      },
+      "collect_results": [
+        {
+          "iteration": 1,
+          "session_id": "d6a55f18-fba8-4118-a280-9b84675154a6",
+          "payload": {
+            "session_id": "d6a55f18-fba8-4118-a280-9b84675154a6",
+            "timestamp": 1780833094986,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 1200,
+              "request_gap_ms": 400,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency"
+              ],
+              "score": 65,
+              "session_id": "d6a55f18-fba8-4118-a280-9b84675154a6",
+              "timestamp": 1780833097003
+            },
+            "ok": true,
+            "status": 200
+          }
+        }
+      ],
+      "dashboard_snapshots": [
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 1,
+                "/demo/platform.html": 1
+              },
+              "recent_scores": [
+                66,
+                65
+              ],
+              "session_count": 2,
+              "suspicious_sessions": 2
+            },
+            "created_at": 1780833094986,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833094986,
+            "last_decision": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "9cf12327-0fb7-427a-9d87-d1ea8d3b684b",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency"
+              ],
+              "request_key": "51fd6a5c42abdecf7e8cb0866e29d3348d1e882c579a9a186a737251046202d3",
+              "risk_profile": {
+                "actor_average": 0,
+                "actor_reputation": 0,
+                "actor_session_count": 2,
+                "aggregate_score": 65,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 0,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 1,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 77,
+                "effective_rolling_average": 77,
+                "event_risk": 82,
+                "event_score": 68,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "protected_page_entries": 0,
+                "recovery_credit": 5,
+                "repeated_endpoint_hits": 0,
+                "repeated_high_risk": 1,
+                "rolling_average": 82,
+                "rolling_max": 82,
+                "session_risk": 65,
+                "soft_signal_count": 1,
+                "strong_signal_count": 1,
+                "suspicious_events": 1,
+                "suspicious_sessions": 0,
+                "window_size": 1
+              },
+              "score": 65,
+              "temp_block_until": 0,
+              "timestamp": 1780833097003
+            },
+            "latest_action": "DELAY",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 65,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 1200,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 400,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 65,
+            "navigation_history": [
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "9cf12327-0fb7-427a-9d87-d1ea8d3b684b",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 0,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 1200,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 400,
+                "score": 65,
+                "timestamp": 1780833094986
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 0,
+              "actor_reputation": 0,
+              "actor_session_count": 2,
+              "aggregate_score": 65,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 0,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 1,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 77,
+              "effective_rolling_average": 77,
+              "event_risk": 82,
+              "event_score": 68,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "protected_page_entries": 0,
+              "recovery_credit": 5,
+              "repeated_endpoint_hits": 0,
+              "repeated_high_risk": 1,
+              "rolling_average": 82,
+              "rolling_max": 82,
+              "session_risk": 65,
+              "soft_signal_count": 1,
+              "strong_signal_count": 1,
+              "suspicious_events": 1,
+              "suspicious_sessions": 0,
+              "window_size": 1
+            },
+            "session_id": "d6a55f18-fba8-4118-a280-9b84675154a6",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile_id": "SWD-02",
+      "description": "Headless default webdriver",
+      "headless": true,
+      "repeats": 1,
+      "final_session_id": "d33f5c4b-00d3-4003-9822-51c079cf1e97",
+      "final_score": 70,
+      "final_classification": "SUSPICIOUS",
+      "final_action": "DELAY",
+      "bot_probability_proxy": 0.7,
+      "risk_profile": {
+        "actor_average": 66,
+        "actor_reputation": 27,
+        "actor_session_count": 4,
+        "aggregate_score": 70,
+        "bot_events": 1,
+        "bot_sessions": 0,
+        "canvas_hash_reuse": 1,
+        "classification": "SUSPICIOUS",
+        "clean_streak": 0,
+        "consecutive_direct_entries": 0,
+        "current_event_classification": "BOT",
+        "direct_entry_penalty": 0,
+        "effective_current_score": 82,
+        "effective_rolling_average": 82,
+        "event_risk": 82,
+        "event_score": 68,
+        "forgiveness_credit": 0,
+        "hard_signal_count": 1,
+        "human_evidence": 0,
+        "human_tab_burst": false,
+        "protected_page_entries": 0,
+        "recovery_credit": 0,
+        "repeated_endpoint_hits": 1,
+        "repeated_high_risk": 1,
+        "rolling_average": 82,
+        "rolling_max": 82,
+        "session_risk": 70,
+        "soft_signal_count": 4,
+        "strong_signal_count": 1,
+        "suspicious_events": 1,
+        "suspicious_sessions": 2,
+        "window_size": 1
+      },
+      "collect_results": [
+        {
+          "iteration": 1,
+          "session_id": "d33f5c4b-00d3-4003-9822-51c079cf1e97",
+          "payload": {
+            "session_id": "d33f5c4b-00d3-4003-9822-51c079cf1e97",
+            "timestamp": 1780833099502,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 0,
+              "request_gap_ms": 0,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency"
+              ],
+              "score": 70,
+              "session_id": "d33f5c4b-00d3-4003-9822-51c079cf1e97",
+              "timestamp": 1780833101516
+            },
+            "ok": true,
+            "status": 200
+          }
+        }
+      ],
+      "dashboard_snapshots": [
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 2,
+                "/demo/platform.html": 2
+              },
+              "recent_scores": [
+                66,
+                65,
+                70,
+                70
+              ],
+              "session_count": 4,
+              "suspicious_sessions": 4
+            },
+            "created_at": 1780833099502,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833099502,
+            "last_decision": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "4cdef5af-aa6d-408d-813e-7a90e952c981",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency"
+              ],
+              "request_key": "6d985ef1fb543dc3105d6493e01487de6f8a6155f2a2af86533a84059762bcaa",
+              "risk_profile": {
+                "actor_average": 66,
+                "actor_reputation": 27,
+                "actor_session_count": 4,
+                "aggregate_score": 70,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 82,
+                "event_risk": 82,
+                "event_score": 68,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 1,
+                "repeated_high_risk": 1,
+                "rolling_average": 82,
+                "rolling_max": 82,
+                "session_risk": 70,
+                "soft_signal_count": 4,
+                "strong_signal_count": 1,
+                "suspicious_events": 1,
+                "suspicious_sessions": 2,
+                "window_size": 1
+              },
+              "score": 70,
+              "temp_block_until": 0,
+              "timestamp": 1780833101516
+            },
+            "latest_action": "DELAY",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 70,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 0,
+              "is_first_page": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 0,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 70,
+            "navigation_history": [
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "4cdef5af-aa6d-408d-813e-7a90e952c981",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 2,
+                  "nav_anomaly": 1,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 1,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 0,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 0,
+                "score": 70,
+                "timestamp": 1780833099502
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 66,
+              "actor_reputation": 27,
+              "actor_session_count": 4,
+              "aggregate_score": 70,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 82,
+              "event_risk": 82,
+              "event_score": 68,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 1,
+              "repeated_high_risk": 1,
+              "rolling_average": 82,
+              "rolling_max": 82,
+              "session_risk": 70,
+              "soft_signal_count": 4,
+              "strong_signal_count": 1,
+              "suspicious_events": 1,
+              "suspicious_sessions": 2,
+              "window_size": 1
+            },
+            "session_id": "d33f5c4b-00d3-4003-9822-51c079cf1e97",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile_id": "SWD-03",
+      "description": "Headless protected-page direct entry",
+      "headless": true,
+      "repeats": 1,
+      "final_session_id": "a8df484f-5988-4f48-9574-c22ef8455786",
+      "final_score": 74,
+      "final_classification": "SUSPICIOUS",
+      "final_action": "DELAY",
+      "bot_probability_proxy": 0.74,
+      "risk_profile": {
+        "actor_average": 68,
+        "actor_reputation": 35,
+        "actor_session_count": 6,
+        "aggregate_score": 74,
+        "bot_events": 1,
+        "bot_sessions": 0,
+        "canvas_hash_reuse": 1,
+        "classification": "SUSPICIOUS",
+        "clean_streak": 0,
+        "consecutive_direct_entries": 1,
+        "current_event_classification": "BOT",
+        "direct_entry_penalty": 0,
+        "effective_current_score": 85,
+        "effective_rolling_average": 85,
+        "event_risk": 85,
+        "event_score": 84,
+        "forgiveness_credit": 0,
+        "hard_signal_count": 1,
+        "human_evidence": 0,
+        "human_tab_burst": false,
+        "protected_page_entries": 1,
+        "recovery_credit": 0,
+        "repeated_endpoint_hits": 0,
+        "repeated_high_risk": 1,
+        "rolling_average": 85,
+        "rolling_max": 85,
+        "session_risk": 73,
+        "soft_signal_count": 3,
+        "strong_signal_count": 2,
+        "suspicious_events": 1,
+        "suspicious_sessions": 4,
+        "window_size": 1
+      },
+      "collect_results": [
+        {
+          "iteration": 1,
+          "session_id": "a8df484f-5988-4f48-9574-c22ef8455786",
+          "payload": {
+            "session_id": "a8df484f-5988-4f48-9574-c22ef8455786",
+            "timestamp": 1780833103923,
+            "page": "/demo/vendors.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 0,
+              "request_gap_ms": 400,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency"
+              ],
+              "score": 74,
+              "session_id": "a8df484f-5988-4f48-9574-c22ef8455786",
+              "timestamp": 1780833105936
+            },
+            "ok": true,
+            "status": 200
+          }
+        }
+      ],
+      "dashboard_snapshots": [
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 3,
+                "/demo/platform.html": 2,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                66,
+                65,
+                70,
+                70,
+                71,
+                74
+              ],
+              "session_count": 6,
+              "suspicious_sessions": 6
+            },
+            "created_at": 1780833103923,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Protected data page opened directly without prior navigation",
+              "Browser fingerprint inconsistency"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/vendors.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833103923,
+            "last_decision": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "58dca85e-11b0-4931-8782-89624dab736a",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency"
+              ],
+              "request_key": "c571283dfaa993a106788629248f94ec99a2870f5daa66b3ebd2847c385059a1",
+              "risk_profile": {
+                "actor_average": 68,
+                "actor_reputation": 35,
+                "actor_session_count": 6,
+                "aggregate_score": 74,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 1,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 85,
+                "effective_rolling_average": 85,
+                "event_risk": 85,
+                "event_score": 84,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "protected_page_entries": 1,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 0,
+                "repeated_high_risk": 1,
+                "rolling_average": 85,
+                "rolling_max": 85,
+                "session_risk": 73,
+                "soft_signal_count": 3,
+                "strong_signal_count": 2,
+                "suspicious_events": 1,
+                "suspicious_sessions": 4,
+                "window_size": 1
+              },
+              "score": 74,
+              "temp_block_until": 0,
+              "timestamp": 1780833105936
+            },
+            "latest_action": "DELAY",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/vendors.html",
+            "latest_score": 74,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 0,
+              "is_first_page": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 400,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 74,
+            "navigation_history": [
+              "/demo/vendors.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "58dca85e-11b0-4931-8782-89624dab736a",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 2,
+                  "nav_anomaly": 1,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 1,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 0,
+                "page": "/demo/vendors.html",
+                "request_gap_ms": 400,
+                "score": 74,
+                "timestamp": 1780833103923
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 68,
+              "actor_reputation": 35,
+              "actor_session_count": 6,
+              "aggregate_score": 74,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 1,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 85,
+              "effective_rolling_average": 85,
+              "event_risk": 85,
+              "event_score": 84,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "protected_page_entries": 1,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 0,
+              "repeated_high_risk": 1,
+              "rolling_average": 85,
+              "rolling_max": 85,
+              "session_risk": 73,
+              "soft_signal_count": 3,
+              "strong_signal_count": 2,
+              "suspicious_events": 1,
+              "suspicious_sessions": 4,
+              "window_size": 1
+            },
+            "session_id": "a8df484f-5988-4f48-9574-c22ef8455786",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile_id": "SWD-04",
+      "description": "Repeated fixed-timing webdriver cadence",
+      "headless": true,
+      "repeats": 6,
+      "final_session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+      "final_score": 71,
+      "final_classification": "SUSPICIOUS",
+      "final_action": "RATE_LIMIT",
+      "bot_probability_proxy": 0.71,
+      "risk_profile": {
+        "actor_average": 71,
+        "actor_reputation": 35,
+        "actor_session_count": 8,
+        "aggregate_score": 71,
+        "bot_events": 1,
+        "bot_sessions": 0,
+        "canvas_hash_reuse": 1,
+        "classification": "SUSPICIOUS",
+        "clean_streak": 0,
+        "consecutive_direct_entries": 0,
+        "current_event_classification": "BOT",
+        "direct_entry_penalty": 0,
+        "effective_current_score": 82,
+        "effective_rolling_average": 73,
+        "event_risk": 82,
+        "event_score": 74,
+        "forgiveness_credit": 0,
+        "hard_signal_count": 1,
+        "human_evidence": 0,
+        "human_tab_burst": false,
+        "ip_collect_window_count": 13,
+        "protected_page_entries": 0,
+        "recovery_credit": 0,
+        "repeated_endpoint_hits": 7,
+        "repeated_high_risk": 1,
+        "rolling_average": 73,
+        "rolling_max": 82,
+        "session_risk": 70,
+        "soft_signal_count": 2,
+        "strong_signal_count": 1,
+        "suspicious_events": 6,
+        "suspicious_sessions": 8,
+        "window_size": 6
+      },
+      "collect_results": [
+        {
+          "iteration": 1,
+          "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+          "payload": {
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "timestamp": 1780833108467,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 20,
+              "request_gap_ms": 25,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency"
+              ],
+              "score": 71,
+              "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+              "timestamp": 1780833110479
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 2,
+          "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+          "payload": {
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "timestamp": 1780833110583,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 20,
+              "request_gap_ms": 25,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency"
+              ],
+              "score": 71,
+              "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+              "timestamp": 1780833112591
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 3,
+          "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+          "payload": {
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "timestamp": 1780833112638,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 20,
+              "request_gap_ms": 25,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency"
+              ],
+              "score": 71,
+              "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+              "timestamp": 1780833114662
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 4,
+          "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+          "payload": {
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "timestamp": 1780833114719,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 20,
+              "request_gap_ms": 25,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (11 collect calls in the last 60 seconds)"
+              ],
+              "score": 71,
+              "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+              "timestamp": 1780833114736
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 5,
+          "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+          "payload": {
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "timestamp": 1780833114810,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 20,
+              "request_gap_ms": 25,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (12 collect calls in the last 60 seconds)"
+              ],
+              "score": 71,
+              "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+              "timestamp": 1780833114819
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 6,
+          "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+          "payload": {
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "timestamp": 1780833114867,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 20,
+              "request_gap_ms": 25,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (13 collect calls in the last 60 seconds)"
+              ],
+              "score": 71,
+              "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+              "timestamp": 1780833114880
+            },
+            "ok": true,
+            "status": 200
+          }
+        }
+      ],
+      "dashboard_snapshots": [
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 4,
+                "/demo/platform.html": 3,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                66,
+                65,
+                70,
+                70,
+                71,
+                74,
+                71,
+                71
+              ],
+              "session_count": 8,
+              "suspicious_sessions": 8
+            },
+            "created_at": 1780833108467,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833108467,
+            "last_decision": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency"
+              ],
+              "request_key": "b2d7d48a9ca3c915626dab41b1648ffe65487e7acc0b0b0ee98a8fa2ad21bb67",
+              "risk_profile": {
+                "actor_average": 69,
+                "actor_reputation": 35,
+                "actor_session_count": 8,
+                "aggregate_score": 71,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 82,
+                "event_risk": 82,
+                "event_score": 68,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 2,
+                "repeated_high_risk": 1,
+                "rolling_average": 82,
+                "rolling_max": 82,
+                "session_risk": 70,
+                "soft_signal_count": 2,
+                "strong_signal_count": 1,
+                "suspicious_events": 1,
+                "suspicious_sessions": 6,
+                "window_size": 1
+              },
+              "score": 71,
+              "temp_block_until": 0,
+              "timestamp": 1780833110479
+            },
+            "latest_action": "DELAY",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 71,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 20,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 25,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 71,
+            "navigation_history": [
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833108467
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 69,
+              "actor_reputation": 35,
+              "actor_session_count": 8,
+              "aggregate_score": 71,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 82,
+              "event_risk": 82,
+              "event_score": 68,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 2,
+              "repeated_high_risk": 1,
+              "rolling_average": 82,
+              "rolling_max": 82,
+              "session_risk": 70,
+              "soft_signal_count": 2,
+              "strong_signal_count": 1,
+              "suspicious_events": 1,
+              "suspicious_sessions": 6,
+              "window_size": 1
+            },
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY",
+              "DELAY"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 4,
+                "/demo/platform.html": 4,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                65,
+                70,
+                70,
+                71,
+                74,
+                71,
+                71,
+                71
+              ],
+              "session_count": 8,
+              "suspicious_sessions": 8
+            },
+            "created_at": 1780833108467,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency",
+              "Suspicious interaction timing"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 2,
+            "last_activity": 1780833110583,
+            "last_decision": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "7ba786e6-bfd0-48ce-a6b4-16b982904c81",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency"
+              ],
+              "request_key": "9e579d442b357ad0bbe3442b45c1ee91b4269ee2288bdd4239085dea2c56e762",
+              "risk_profile": {
+                "actor_average": 70,
+                "actor_reputation": 35,
+                "actor_session_count": 8,
+                "aggregate_score": 71,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 76,
+                "event_risk": 82,
+                "event_score": 74,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 3,
+                "repeated_high_risk": 1,
+                "rolling_average": 76,
+                "rolling_max": 82,
+                "session_risk": 68,
+                "soft_signal_count": 2,
+                "strong_signal_count": 1,
+                "suspicious_events": 2,
+                "suspicious_sessions": 8,
+                "window_size": 2
+              },
+              "score": 71,
+              "temp_block_until": 0,
+              "timestamp": 1780833112591
+            },
+            "latest_action": "DELAY",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 71,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 20,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 25,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 71,
+            "navigation_history": [
+              "/demo/platform.html",
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833108467
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "7ba786e6-bfd0-48ce-a6b4-16b982904c81",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833110583
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 70,
+              "actor_reputation": 35,
+              "actor_session_count": 8,
+              "aggregate_score": 71,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 76,
+              "event_risk": 82,
+              "event_score": 74,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 3,
+              "repeated_high_risk": 1,
+              "rolling_average": 76,
+              "rolling_max": 82,
+              "session_risk": 68,
+              "soft_signal_count": 2,
+              "strong_signal_count": 1,
+              "suspicious_events": 2,
+              "suspicious_sessions": 8,
+              "window_size": 2
+            },
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY",
+              "DELAY",
+              "DELAY"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 4,
+                "/demo/platform.html": 5,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                70,
+                70,
+                71,
+                74,
+                71,
+                71,
+                71,
+                71
+              ],
+              "session_count": 8,
+              "suspicious_sessions": 8
+            },
+            "created_at": 1780833108467,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency",
+              "Suspicious interaction timing"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 3,
+            "last_activity": 1780833112638,
+            "last_decision": {
+              "action": "DELAY",
+              "action_payload": {
+                "delay_seconds": 2,
+                "message": "Processing request...",
+                "status": "delayed"
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "064fe097-de46-4704-8e73-72ba0cd4be47",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency"
+              ],
+              "request_key": "4746f1f31790baa371423335ef8348ad5b4879e106831901be36a035544bd7c8",
+              "risk_profile": {
+                "actor_average": 70,
+                "actor_reputation": 35,
+                "actor_session_count": 8,
+                "aggregate_score": 71,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 75,
+                "event_risk": 82,
+                "event_score": 74,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 4,
+                "repeated_high_risk": 1,
+                "rolling_average": 75,
+                "rolling_max": 82,
+                "session_risk": 68,
+                "soft_signal_count": 2,
+                "strong_signal_count": 1,
+                "suspicious_events": 3,
+                "suspicious_sessions": 8,
+                "window_size": 3
+              },
+              "score": 71,
+              "temp_block_until": 0,
+              "timestamp": 1780833114662
+            },
+            "latest_action": "DELAY",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 71,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 20,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 25,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 71,
+            "navigation_history": [
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833108467
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "7ba786e6-bfd0-48ce-a6b4-16b982904c81",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833110583
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "064fe097-de46-4704-8e73-72ba0cd4be47",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833112638
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 70,
+              "actor_reputation": 35,
+              "actor_session_count": 8,
+              "aggregate_score": 71,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 75,
+              "event_risk": 82,
+              "event_score": 74,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 4,
+              "repeated_high_risk": 1,
+              "rolling_average": 75,
+              "rolling_max": 82,
+              "session_risk": 68,
+              "soft_signal_count": 2,
+              "strong_signal_count": 1,
+              "suspicious_events": 3,
+              "suspicious_sessions": 8,
+              "window_size": 3
+            },
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY",
+              "DELAY",
+              "DELAY",
+              "RATE_LIMIT"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 4,
+                "/demo/platform.html": 6,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                70,
+                71,
+                74,
+                71,
+                71,
+                71,
+                71,
+                71
+              ],
+              "session_count": 8,
+              "suspicious_sessions": 8
+            },
+            "created_at": 1780833108467,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency",
+              "Suspicious interaction timing",
+              "IP request burst detected (11 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 4,
+            "last_activity": 1780833114719,
+            "last_decision": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "67bac806-c6dd-48a1-92d1-5da5bc0fa7a2",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (11 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "0eb354f5267ecaab43f759bccde03e66a30a7739fc6711809fe8bd54d513444e",
+              "risk_profile": {
+                "actor_average": 70,
+                "actor_reputation": 35,
+                "actor_session_count": 8,
+                "aggregate_score": 71,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 74,
+                "event_risk": 82,
+                "event_score": 74,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 11,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 5,
+                "repeated_high_risk": 1,
+                "rolling_average": 74,
+                "rolling_max": 82,
+                "session_risk": 69,
+                "soft_signal_count": 2,
+                "strong_signal_count": 1,
+                "suspicious_events": 4,
+                "suspicious_sessions": 8,
+                "window_size": 4
+              },
+              "score": 71,
+              "temp_block_until": 0,
+              "timestamp": 1780833114736
+            },
+            "latest_action": "RATE_LIMIT",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 71,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 20,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 25,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 71,
+            "navigation_history": [
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833108467
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "7ba786e6-bfd0-48ce-a6b4-16b982904c81",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833110583
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "064fe097-de46-4704-8e73-72ba0cd4be47",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833112638
+              },
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "67bac806-c6dd-48a1-92d1-5da5bc0fa7a2",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833114719
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 70,
+              "actor_reputation": 35,
+              "actor_session_count": 8,
+              "aggregate_score": 71,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 74,
+              "event_risk": 82,
+              "event_score": 74,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 11,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 5,
+              "repeated_high_risk": 1,
+              "rolling_average": 74,
+              "rolling_max": 82,
+              "session_risk": 69,
+              "soft_signal_count": 2,
+              "strong_signal_count": 1,
+              "suspicious_events": 4,
+              "suspicious_sessions": 8,
+              "window_size": 4
+            },
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY",
+              "DELAY",
+              "DELAY",
+              "RATE_LIMIT",
+              "RATE_LIMIT"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 4,
+                "/demo/platform.html": 7,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                71,
+                74,
+                71,
+                71,
+                71,
+                71,
+                71,
+                71
+              ],
+              "session_count": 8,
+              "suspicious_sessions": 8
+            },
+            "created_at": 1780833108467,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency",
+              "Suspicious interaction timing",
+              "IP request burst detected (11 collect calls in the last 60 seconds)",
+              "IP request burst detected (12 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 5,
+            "last_activity": 1780833114810,
+            "last_decision": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "c0f01abb-93bc-406c-ae44-15508b2a5f8c",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (12 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "82216feb87161a3045a6c1ecb9683074456ec4f0862132dff7b412a62a58fa3e",
+              "risk_profile": {
+                "actor_average": 70,
+                "actor_reputation": 35,
+                "actor_session_count": 8,
+                "aggregate_score": 71,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 73,
+                "event_risk": 82,
+                "event_score": 74,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 12,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 6,
+                "repeated_high_risk": 1,
+                "rolling_average": 73,
+                "rolling_max": 82,
+                "session_risk": 69,
+                "soft_signal_count": 2,
+                "strong_signal_count": 1,
+                "suspicious_events": 5,
+                "suspicious_sessions": 8,
+                "window_size": 5
+              },
+              "score": 71,
+              "temp_block_until": 0,
+              "timestamp": 1780833114819
+            },
+            "latest_action": "RATE_LIMIT",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 71,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 20,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 25,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 71,
+            "navigation_history": [
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833108467
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "7ba786e6-bfd0-48ce-a6b4-16b982904c81",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833110583
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "064fe097-de46-4704-8e73-72ba0cd4be47",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833112638
+              },
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "67bac806-c6dd-48a1-92d1-5da5bc0fa7a2",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833114719
+              },
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "c0f01abb-93bc-406c-ae44-15508b2a5f8c",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833114810
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 70,
+              "actor_reputation": 35,
+              "actor_session_count": 8,
+              "aggregate_score": 71,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 73,
+              "event_risk": 82,
+              "event_score": 74,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 12,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 6,
+              "repeated_high_risk": 1,
+              "rolling_average": 73,
+              "rolling_max": 82,
+              "session_risk": 69,
+              "soft_signal_count": 2,
+              "strong_signal_count": 1,
+              "suspicious_events": 5,
+              "suspicious_sessions": 8,
+              "window_size": 5
+            },
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "DELAY",
+              "DELAY",
+              "DELAY",
+              "RATE_LIMIT",
+              "RATE_LIMIT",
+              "RATE_LIMIT"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 4,
+                "/demo/platform.html": 8,
+                "/demo/vendors.html": 1
+              },
+              "recent_scores": [
+                74,
+                71,
+                71,
+                71,
+                71,
+                71,
+                71,
+                71
+              ],
+              "session_count": 8,
+              "suspicious_sessions": 8
+            },
+            "created_at": 1780833108467,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency",
+              "Suspicious interaction timing",
+              "IP request burst detected (11 collect calls in the last 60 seconds)",
+              "IP request burst detected (12 collect calls in the last 60 seconds)",
+              "IP request burst detected (13 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 6,
+            "last_activity": 1780833114867,
+            "last_decision": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "c2ebbbd1-b06f-445d-aa03-888ff6ff1996",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Suspicious interaction timing",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (13 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "7e933fe952c96efc757ea158386241b122d33213e19817d32ac122db79e2410d",
+              "risk_profile": {
+                "actor_average": 71,
+                "actor_reputation": 35,
+                "actor_session_count": 8,
+                "aggregate_score": 71,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 82,
+                "effective_rolling_average": 73,
+                "event_risk": 82,
+                "event_score": 74,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 13,
+                "protected_page_entries": 0,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 7,
+                "repeated_high_risk": 1,
+                "rolling_average": 73,
+                "rolling_max": 82,
+                "session_risk": 70,
+                "soft_signal_count": 2,
+                "strong_signal_count": 1,
+                "suspicious_events": 6,
+                "suspicious_sessions": 8,
+                "window_size": 6
+              },
+              "score": 71,
+              "temp_block_until": 0,
+              "timestamp": 1780833114880
+            },
+            "latest_action": "RATE_LIMIT",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 71,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 20,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 25,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 71,
+            "navigation_history": [
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html",
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "b3b98312-408b-470d-87ad-598f5893a590",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833108467
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "7ba786e6-bfd0-48ce-a6b4-16b982904c81",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833110583
+              },
+              {
+                "action": "DELAY",
+                "classification": "SUSPICIOUS",
+                "event_id": "064fe097-de46-4704-8e73-72ba0cd4be47",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833112638
+              },
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "67bac806-c6dd-48a1-92d1-5da5bc0fa7a2",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833114719
+              },
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "c0f01abb-93bc-406c-ae44-15508b2a5f8c",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833114810
+              },
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "c2ebbbd1-b06f-445d-aa03-888ff6ff1996",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 1,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 20,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 25,
+                "score": 71,
+                "timestamp": 1780833114867
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 71,
+              "actor_reputation": 35,
+              "actor_session_count": 8,
+              "aggregate_score": 71,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 82,
+              "effective_rolling_average": 73,
+              "event_risk": 82,
+              "event_score": 74,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 13,
+              "protected_page_entries": 0,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 7,
+              "repeated_high_risk": 1,
+              "rolling_average": 73,
+              "rolling_max": 82,
+              "session_risk": 70,
+              "soft_signal_count": 2,
+              "strong_signal_count": 1,
+              "suspicious_events": 6,
+              "suspicious_sessions": 8,
+              "window_size": 6
+            },
+            "session_id": "b63861b3-5aa4-42c5-9cb5-4eb18e897879",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile_id": "SWD-05",
+      "description": "Fingerprint mismatch Windows UA with Mac platform",
+      "headless": true,
+      "repeats": 1,
+      "final_session_id": "2a7841b2-2a7c-4a4e-9acc-8f25b2a4abcb",
+      "final_score": 67,
+      "final_classification": "SUSPICIOUS",
+      "final_action": "RATE_LIMIT",
+      "bot_probability_proxy": 0.67,
+      "risk_profile": {
+        "actor_average": 66,
+        "actor_reputation": 17,
+        "actor_session_count": 2,
+        "aggregate_score": 67,
+        "bot_events": 1,
+        "bot_sessions": 0,
+        "canvas_hash_reuse": 0,
+        "classification": "SUSPICIOUS",
+        "clean_streak": 1,
+        "consecutive_direct_entries": 0,
+        "current_event_classification": "BOT",
+        "direct_entry_penalty": 0,
+        "effective_current_score": 77,
+        "effective_rolling_average": 77,
+        "event_risk": 82,
+        "event_score": 68,
+        "forgiveness_credit": 0,
+        "hard_signal_count": 1,
+        "human_evidence": 0,
+        "human_tab_burst": false,
+        "ip_collect_window_count": 15,
+        "protected_page_entries": 0,
+        "recovery_credit": 5,
+        "repeated_endpoint_hits": 0,
+        "repeated_high_risk": 1,
+        "rolling_average": 82,
+        "rolling_max": 82,
+        "session_risk": 65,
+        "soft_signal_count": 1,
+        "strong_signal_count": 1,
+        "suspicious_events": 1,
+        "suspicious_sessions": 1,
+        "window_size": 1
+      },
+      "collect_results": [
+        {
+          "iteration": 1,
+          "session_id": "2a7841b2-2a7c-4a4e-9acc-8f25b2a4abcb",
+          "payload": {
+            "session_id": "2a7841b2-2a7c-4a4e-9acc-8f25b2a4abcb",
+            "timestamp": 1780833116667,
+            "page": "/demo/platform.html",
+            "signals": {
+              "cdp_getter": false,
+              "webrtc_disabled": false,
+              "webgl_disabled": false,
+              "permissions_all_denied": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 1200,
+              "request_gap_ms": 400,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "challenge_url": null,
+              "classification": "SUSPICIOUS",
+              "confidence": "LOW",
+              "duplicate": false,
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (15 collect calls in the last 60 seconds)"
+              ],
+              "score": 67,
+              "session_id": "2a7841b2-2a7c-4a4e-9acc-8f25b2a4abcb",
+              "timestamp": 1780833116687
+            },
+            "ok": true,
+            "status": 200
+          }
+        }
+      ],
+      "dashboard_snapshots": [
+        {
+          "data": {
+            "actions_taken": [
+              "RATE_LIMIT"
+            ],
+            "actor_key": "e86554adb915011e7eac2b7a7a53640f6cc6f0893f44a68db7d17658bdb558c4",
+            "actor_profile": {
+              "bot_sessions": 0,
+              "endpoint_counts": {
+                "/demo/index.html": 1,
+                "/demo/platform.html": 1
+              },
+              "recent_scores": [
+                66,
+                67
+              ],
+              "session_count": 2,
+              "suspicious_sessions": 2
+            },
+            "created_at": 1780833116667,
+            "detection_signals_triggered": [
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "Browser fingerprint inconsistency",
+              "IP request burst detected (15 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/platform.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833116667,
+            "last_decision": {
+              "action": "RATE_LIMIT",
+              "action_payload": {
+                "limit_per_minute": 12,
+                "message": "Request rate reduced while risk is elevated",
+                "retry_after_seconds": 30,
+                "status": "rate_limited",
+                "status_code": 429
+              },
+              "classification": "SUSPICIOUS",
+              "event_id": "afa60bf8-4d24-4ed8-b952-c78c9ea551a5",
+              "reasons": [
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (15 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "05de54eb7506b1f1510ddcdd698f1d3d6500e7ff70a67b9ac9d722313a576dba",
+              "risk_profile": {
+                "actor_average": 66,
+                "actor_reputation": 17,
+                "actor_session_count": 2,
+                "aggregate_score": 67,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 0,
+                "classification": "SUSPICIOUS",
+                "clean_streak": 1,
+                "consecutive_direct_entries": 0,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 77,
+                "effective_rolling_average": 77,
+                "event_risk": 82,
+                "event_score": 68,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 1,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 15,
+                "protected_page_entries": 0,
+                "recovery_credit": 5,
+                "repeated_endpoint_hits": 0,
+                "repeated_high_risk": 1,
+                "rolling_average": 82,
+                "rolling_max": 82,
+                "session_risk": 65,
+                "soft_signal_count": 1,
+                "strong_signal_count": 1,
+                "suspicious_events": 1,
+                "suspicious_sessions": 1,
+                "window_size": 1
+              },
+              "score": 67,
+              "temp_block_until": 0,
+              "timestamp": 1780833116687
+            },
+            "latest_action": "RATE_LIMIT",
+            "latest_classification": "SUSPICIOUS",
+            "latest_page": "/demo/platform.html",
+            "latest_score": 67,
+            "latest_signals": {
+              "cdp_getter": false,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 1200,
+              "is_first_page": false,
+              "nav_referrer": "http://localhost:8000/demo/index.html",
+              "nav_type": "navigate",
+              "permissions_all_denied": false,
+              "request_gap_ms": 400,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": false,
+              "webrtc_disabled": false
+            },
+            "max_score": 67,
+            "navigation_history": [
+              "/demo/platform.html"
+            ],
+            "recent_events": [
+              {
+                "action": "RATE_LIMIT",
+                "classification": "SUSPICIOUS",
+                "event_id": "afa60bf8-4d24-4ed8-b952-c78c9ea551a5",
+                "features": {
+                  "cdp_getter": 0,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 0,
+                  "nav_anomaly": 0,
+                  "permissions_all_denied": 0,
+                  "protected_page_direct_entry": 0,
+                  "request_gap_anomaly": 0,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 0
+                },
+                "interaction_delay_ms": 1200,
+                "page": "/demo/platform.html",
+                "request_gap_ms": 400,
+                "score": 67,
+                "timestamp": 1780833116667
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 66,
+              "actor_reputation": 17,
+              "actor_session_count": 2,
+              "aggregate_score": 67,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 0,
+              "classification": "SUSPICIOUS",
+              "clean_streak": 1,
+              "consecutive_direct_entries": 0,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 77,
+              "effective_rolling_average": 77,
+              "event_risk": 82,
+              "event_score": 68,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 1,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 15,
+              "protected_page_entries": 0,
+              "recovery_credit": 5,
+              "repeated_endpoint_hits": 0,
+              "repeated_high_risk": 1,
+              "rolling_average": 82,
+              "rolling_max": 82,
+              "session_risk": 65,
+              "soft_signal_count": 1,
+              "strong_signal_count": 1,
+              "suspicious_events": 1,
+              "suspicious_sessions": 1,
+              "window_size": 1
+            },
+            "session_id": "2a7841b2-2a7c-4a4e-9acc-8f25b2a4abcb",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile_id": "SWD-06",
+      "description": "Stacked high-risk webdriver",
+      "headless": true,
+      "repeats": 4,
+      "final_session_id": "5fa78785-e08d-4ed6-a71b-ac4b9ac9aad3",
+      "final_score": 86,
+      "final_classification": "BOT",
+      "final_action": "STALE_DATA",
+      "bot_probability_proxy": 0.86,
+      "risk_profile": {
+        "actor_average": 76,
+        "actor_reputation": 35,
+        "actor_session_count": 13,
+        "aggregate_score": 86,
+        "bot_events": 1,
+        "bot_sessions": 3,
+        "canvas_hash_reuse": 1,
+        "classification": "BOT",
+        "clean_streak": 0,
+        "consecutive_direct_entries": 1,
+        "current_event_classification": "BOT",
+        "direct_entry_penalty": 0,
+        "effective_current_score": 100,
+        "effective_rolling_average": 100,
+        "event_risk": 100,
+        "event_score": 97,
+        "forgiveness_credit": 0,
+        "hard_signal_count": 2,
+        "human_evidence": 0,
+        "human_tab_burst": false,
+        "ip_collect_window_count": 20,
+        "protected_page_entries": 1,
+        "recovery_credit": 0,
+        "repeated_endpoint_hits": 4,
+        "repeated_high_risk": 1,
+        "rolling_average": 100,
+        "rolling_max": 100,
+        "session_risk": 86,
+        "soft_signal_count": 4,
+        "strong_signal_count": 4,
+        "suspicious_events": 1,
+        "suspicious_sessions": 9,
+        "window_size": 1
+      },
+      "collect_results": [
+        {
+          "iteration": 1,
+          "session_id": "a62807d0-27a0-4406-bfca-430b51b11c48",
+          "payload": {
+            "session_id": "a62807d0-27a0-4406-bfca-430b51b11c48",
+            "timestamp": 1780833119060,
+            "page": "/demo/vendors.html",
+            "signals": {
+              "cdp_getter": true,
+              "webrtc_disabled": true,
+              "webgl_disabled": true,
+              "permissions_all_denied": true,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 0,
+              "request_gap_ms": 0,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "challenge_url": null,
+              "classification": "BOT",
+              "confidence": "MEDIUM",
+              "duplicate": false,
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (17 collect calls in the last 60 seconds)"
+              ],
+              "score": 86,
+              "session_id": "a62807d0-27a0-4406-bfca-430b51b11c48",
+              "timestamp": 1780833119091
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 2,
+          "session_id": "9996d696-e546-4dfd-8084-84237231047a",
+          "payload": {
+            "session_id": "9996d696-e546-4dfd-8084-84237231047a",
+            "timestamp": 1780833119148,
+            "page": "/demo/vendors.html",
+            "signals": {
+              "cdp_getter": true,
+              "webrtc_disabled": true,
+              "webgl_disabled": true,
+              "permissions_all_denied": true,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 0,
+              "request_gap_ms": 0,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "challenge_url": null,
+              "classification": "BOT",
+              "confidence": "MEDIUM",
+              "duplicate": false,
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (18 collect calls in the last 60 seconds)"
+              ],
+              "score": 86,
+              "session_id": "9996d696-e546-4dfd-8084-84237231047a",
+              "timestamp": 1780833119161
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 3,
+          "session_id": "86fea431-acaa-4569-856b-75dc3ee734a2",
+          "payload": {
+            "session_id": "86fea431-acaa-4569-856b-75dc3ee734a2",
+            "timestamp": 1780833119218,
+            "page": "/demo/vendors.html",
+            "signals": {
+              "cdp_getter": true,
+              "webrtc_disabled": true,
+              "webgl_disabled": true,
+              "permissions_all_denied": true,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 0,
+              "request_gap_ms": 0,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "challenge_url": null,
+              "classification": "BOT",
+              "confidence": "MEDIUM",
+              "duplicate": false,
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (19 collect calls in the last 60 seconds)"
+              ],
+              "score": 86,
+              "session_id": "86fea431-acaa-4569-856b-75dc3ee734a2",
+              "timestamp": 1780833119268
+            },
+            "ok": true,
+            "status": 200
+          }
+        },
+        {
+          "iteration": 4,
+          "session_id": "5fa78785-e08d-4ed6-a71b-ac4b9ac9aad3",
+          "payload": {
+            "session_id": "5fa78785-e08d-4ed6-a71b-ac4b9ac9aad3",
+            "timestamp": 1780833119312,
+            "page": "/demo/vendors.html",
+            "signals": {
+              "cdp_getter": true,
+              "webrtc_disabled": true,
+              "webgl_disabled": true,
+              "permissions_all_denied": true,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "is_first_page": false,
+              "interaction_delay_ms": 0,
+              "request_gap_ms": 0,
+              "timing_low_variance": 0,
+              "same_referrer_burst_count": 0,
+              "center_click_streak": 0,
+              "tracked_clicks": 0,
+              "click_position_low_variance": 0
+            },
+            "fingerprint": {
+              "canvas_hash": "45039941",
+              "color_depth": 24,
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            }
+          },
+          "response": {
+            "data": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "challenge_url": null,
+              "classification": "BOT",
+              "confidence": "MEDIUM",
+              "duplicate": false,
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (20 collect calls in the last 60 seconds)"
+              ],
+              "score": 86,
+              "session_id": "5fa78785-e08d-4ed6-a71b-ac4b9ac9aad3",
+              "timestamp": 1780833119322
+            },
+            "ok": true,
+            "status": 200
+          }
+        }
+      ],
+      "dashboard_snapshots": [
+        {
+          "data": {
+            "actions_taken": [
+              "STALE_DATA"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 1,
+              "endpoint_counts": {
+                "/demo/index.html": 5,
+                "/demo/platform.html": 8,
+                "/demo/vendors.html": 2
+              },
+              "recent_scores": [
+                71,
+                71,
+                71,
+                71,
+                71,
+                71,
+                71,
+                86
+              ],
+              "session_count": 10,
+              "suspicious_sessions": 9
+            },
+            "created_at": 1780833119060,
+            "detection_signals_triggered": [
+              "CDP Runtime.enable side-effect detected",
+              "WebRTC and WebGL both disabled",
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "All navigator.permissions states denied",
+              "Protected data page opened directly without prior navigation",
+              "Browser fingerprint inconsistency",
+              "IP request burst detected (17 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/vendors.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833119060,
+            "last_decision": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "classification": "BOT",
+              "event_id": "a6c2dcba-1e72-4ee9-b1ca-cf4557618322",
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (17 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "e415be1dddd8f4bc106a3e64d94c4a9c6bf11d1e791a7d0d4c6c26ca5677d454",
+              "risk_profile": {
+                "actor_average": 71,
+                "actor_reputation": 35,
+                "actor_session_count": 10,
+                "aggregate_score": 86,
+                "bot_events": 1,
+                "bot_sessions": 0,
+                "canvas_hash_reuse": 1,
+                "classification": "BOT",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 1,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 100,
+                "effective_rolling_average": 100,
+                "event_risk": 100,
+                "event_score": 97,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 2,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 17,
+                "protected_page_entries": 1,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 1,
+                "repeated_high_risk": 1,
+                "rolling_average": 100,
+                "rolling_max": 100,
+                "session_risk": 85,
+                "soft_signal_count": 4,
+                "strong_signal_count": 4,
+                "suspicious_events": 1,
+                "suspicious_sessions": 9,
+                "window_size": 1
+              },
+              "score": 86,
+              "temp_block_until": 0,
+              "timestamp": 1780833119091
+            },
+            "latest_action": "STALE_DATA",
+            "latest_classification": "BOT",
+            "latest_page": "/demo/vendors.html",
+            "latest_score": 86,
+            "latest_signals": {
+              "cdp_getter": true,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 0,
+              "is_first_page": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "permissions_all_denied": true,
+              "request_gap_ms": 0,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": true,
+              "webrtc_disabled": true
+            },
+            "max_score": 86,
+            "navigation_history": [
+              "/demo/vendors.html"
+            ],
+            "recent_events": [
+              {
+                "action": "STALE_DATA",
+                "classification": "BOT",
+                "event_id": "a6c2dcba-1e72-4ee9-b1ca-cf4557618322",
+                "features": {
+                  "cdp_getter": 1,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 2,
+                  "nav_anomaly": 1,
+                  "permissions_all_denied": 1,
+                  "protected_page_direct_entry": 1,
+                  "request_gap_anomaly": 1,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 1
+                },
+                "interaction_delay_ms": 0,
+                "page": "/demo/vendors.html",
+                "request_gap_ms": 0,
+                "score": 86,
+                "timestamp": 1780833119060
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 71,
+              "actor_reputation": 35,
+              "actor_session_count": 10,
+              "aggregate_score": 86,
+              "bot_events": 1,
+              "bot_sessions": 0,
+              "canvas_hash_reuse": 1,
+              "classification": "BOT",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 1,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 100,
+              "effective_rolling_average": 100,
+              "event_risk": 100,
+              "event_score": 97,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 2,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 17,
+              "protected_page_entries": 1,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 1,
+              "repeated_high_risk": 1,
+              "rolling_average": 100,
+              "rolling_max": 100,
+              "session_risk": 85,
+              "soft_signal_count": 4,
+              "strong_signal_count": 4,
+              "suspicious_events": 1,
+              "suspicious_sessions": 9,
+              "window_size": 1
+            },
+            "session_id": "a62807d0-27a0-4406-bfca-430b51b11c48",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "STALE_DATA"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 2,
+              "endpoint_counts": {
+                "/demo/index.html": 5,
+                "/demo/platform.html": 8,
+                "/demo/vendors.html": 3
+              },
+              "recent_scores": [
+                71,
+                71,
+                71,
+                71,
+                71,
+                71,
+                86,
+                86
+              ],
+              "session_count": 11,
+              "suspicious_sessions": 9
+            },
+            "created_at": 1780833119148,
+            "detection_signals_triggered": [
+              "CDP Runtime.enable side-effect detected",
+              "WebRTC and WebGL both disabled",
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "All navigator.permissions states denied",
+              "Protected data page opened directly without prior navigation",
+              "Browser fingerprint inconsistency",
+              "IP request burst detected (18 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/vendors.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833119148,
+            "last_decision": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "classification": "BOT",
+              "event_id": "1bb0fab5-a4f5-4e4c-bfc6-d5aa4ff8d82a",
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (18 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "fc1f31b0303109d03c7a37dc607798a609ff26810743c2b4a2aa723051da920e",
+              "risk_profile": {
+                "actor_average": 73,
+                "actor_reputation": 35,
+                "actor_session_count": 11,
+                "aggregate_score": 86,
+                "bot_events": 1,
+                "bot_sessions": 1,
+                "canvas_hash_reuse": 1,
+                "classification": "BOT",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 1,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 100,
+                "effective_rolling_average": 100,
+                "event_risk": 100,
+                "event_score": 97,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 2,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 18,
+                "protected_page_entries": 1,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 2,
+                "repeated_high_risk": 1,
+                "rolling_average": 100,
+                "rolling_max": 100,
+                "session_risk": 86,
+                "soft_signal_count": 4,
+                "strong_signal_count": 4,
+                "suspicious_events": 1,
+                "suspicious_sessions": 9,
+                "window_size": 1
+              },
+              "score": 86,
+              "temp_block_until": 0,
+              "timestamp": 1780833119161
+            },
+            "latest_action": "STALE_DATA",
+            "latest_classification": "BOT",
+            "latest_page": "/demo/vendors.html",
+            "latest_score": 86,
+            "latest_signals": {
+              "cdp_getter": true,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 0,
+              "is_first_page": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "permissions_all_denied": true,
+              "request_gap_ms": 0,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": true,
+              "webrtc_disabled": true
+            },
+            "max_score": 86,
+            "navigation_history": [
+              "/demo/vendors.html"
+            ],
+            "recent_events": [
+              {
+                "action": "STALE_DATA",
+                "classification": "BOT",
+                "event_id": "1bb0fab5-a4f5-4e4c-bfc6-d5aa4ff8d82a",
+                "features": {
+                  "cdp_getter": 1,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 2,
+                  "nav_anomaly": 1,
+                  "permissions_all_denied": 1,
+                  "protected_page_direct_entry": 1,
+                  "request_gap_anomaly": 1,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 1
+                },
+                "interaction_delay_ms": 0,
+                "page": "/demo/vendors.html",
+                "request_gap_ms": 0,
+                "score": 86,
+                "timestamp": 1780833119148
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 73,
+              "actor_reputation": 35,
+              "actor_session_count": 11,
+              "aggregate_score": 86,
+              "bot_events": 1,
+              "bot_sessions": 1,
+              "canvas_hash_reuse": 1,
+              "classification": "BOT",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 1,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 100,
+              "effective_rolling_average": 100,
+              "event_risk": 100,
+              "event_score": 97,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 2,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 18,
+              "protected_page_entries": 1,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 2,
+              "repeated_high_risk": 1,
+              "rolling_average": 100,
+              "rolling_max": 100,
+              "session_risk": 86,
+              "soft_signal_count": 4,
+              "strong_signal_count": 4,
+              "suspicious_events": 1,
+              "suspicious_sessions": 9,
+              "window_size": 1
+            },
+            "session_id": "9996d696-e546-4dfd-8084-84237231047a",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "STALE_DATA"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 3,
+              "endpoint_counts": {
+                "/demo/index.html": 5,
+                "/demo/platform.html": 8,
+                "/demo/vendors.html": 4
+              },
+              "recent_scores": [
+                71,
+                71,
+                71,
+                71,
+                71,
+                86,
+                86,
+                86
+              ],
+              "session_count": 12,
+              "suspicious_sessions": 9
+            },
+            "created_at": 1780833119218,
+            "detection_signals_triggered": [
+              "CDP Runtime.enable side-effect detected",
+              "WebRTC and WebGL both disabled",
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "All navigator.permissions states denied",
+              "Protected data page opened directly without prior navigation",
+              "Browser fingerprint inconsistency",
+              "IP request burst detected (19 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/vendors.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833119218,
+            "last_decision": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "classification": "BOT",
+              "event_id": "34cb717c-46a0-4f47-9988-0917e2826dc0",
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (19 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "8b75b6a66ee9ee8a0243c59e02c93784e900019c8935c95c57c51ac39daa60ed",
+              "risk_profile": {
+                "actor_average": 74,
+                "actor_reputation": 35,
+                "actor_session_count": 12,
+                "aggregate_score": 86,
+                "bot_events": 1,
+                "bot_sessions": 2,
+                "canvas_hash_reuse": 1,
+                "classification": "BOT",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 1,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 100,
+                "effective_rolling_average": 100,
+                "event_risk": 100,
+                "event_score": 97,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 2,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 19,
+                "protected_page_entries": 1,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 3,
+                "repeated_high_risk": 1,
+                "rolling_average": 100,
+                "rolling_max": 100,
+                "session_risk": 86,
+                "soft_signal_count": 4,
+                "strong_signal_count": 4,
+                "suspicious_events": 1,
+                "suspicious_sessions": 9,
+                "window_size": 1
+              },
+              "score": 86,
+              "temp_block_until": 0,
+              "timestamp": 1780833119268
+            },
+            "latest_action": "STALE_DATA",
+            "latest_classification": "BOT",
+            "latest_page": "/demo/vendors.html",
+            "latest_score": 86,
+            "latest_signals": {
+              "cdp_getter": true,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 0,
+              "is_first_page": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "permissions_all_denied": true,
+              "request_gap_ms": 0,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": true,
+              "webrtc_disabled": true
+            },
+            "max_score": 86,
+            "navigation_history": [
+              "/demo/vendors.html"
+            ],
+            "recent_events": [
+              {
+                "action": "STALE_DATA",
+                "classification": "BOT",
+                "event_id": "34cb717c-46a0-4f47-9988-0917e2826dc0",
+                "features": {
+                  "cdp_getter": 1,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 2,
+                  "nav_anomaly": 1,
+                  "permissions_all_denied": 1,
+                  "protected_page_direct_entry": 1,
+                  "request_gap_anomaly": 1,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 1
+                },
+                "interaction_delay_ms": 0,
+                "page": "/demo/vendors.html",
+                "request_gap_ms": 0,
+                "score": 86,
+                "timestamp": 1780833119218
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 74,
+              "actor_reputation": 35,
+              "actor_session_count": 12,
+              "aggregate_score": 86,
+              "bot_events": 1,
+              "bot_sessions": 2,
+              "canvas_hash_reuse": 1,
+              "classification": "BOT",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 1,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 100,
+              "effective_rolling_average": 100,
+              "event_risk": 100,
+              "event_score": 97,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 2,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 19,
+              "protected_page_entries": 1,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 3,
+              "repeated_high_risk": 1,
+              "rolling_average": 100,
+              "rolling_max": 100,
+              "session_risk": 86,
+              "soft_signal_count": 4,
+              "strong_signal_count": 4,
+              "suspicious_events": 1,
+              "suspicious_sessions": 9,
+              "window_size": 1
+            },
+            "session_id": "86fea431-acaa-4569-856b-75dc3ee734a2",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        },
+        {
+          "data": {
+            "actions_taken": [
+              "STALE_DATA"
+            ],
+            "actor_key": "3a1253c8f0b20d44a2aa8645813955f0e9d62cddcec09418ce178be653256d70",
+            "actor_profile": {
+              "bot_sessions": 4,
+              "endpoint_counts": {
+                "/demo/index.html": 5,
+                "/demo/platform.html": 8,
+                "/demo/vendors.html": 5
+              },
+              "recent_scores": [
+                71,
+                71,
+                71,
+                71,
+                86,
+                86,
+                86,
+                86
+              ],
+              "session_count": 13,
+              "suspicious_sessions": 9
+            },
+            "created_at": 1780833119312,
+            "detection_signals_triggered": [
+              "CDP Runtime.enable side-effect detected",
+              "WebRTC and WebGL both disabled",
+              "Default headless screen resolution detected",
+              "Display dimensions are inconsistent with the inferred device family",
+              "All navigator.permissions states denied",
+              "Protected data page opened directly without prior navigation",
+              "Browser fingerprint inconsistency",
+              "IP request burst detected (20 collect calls in the last 60 seconds)"
+            ],
+            "device": {
+              "device_memory": 8,
+              "hardware_concurrency": 8,
+              "language_count": 3,
+              "platform": "MacIntel",
+              "screen": "800x600",
+              "timezone": "Asia/Calcutta",
+              "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+              "webgl_renderer": ""
+            },
+            "distinct_pages": [
+              "/demo/vendors.html"
+            ],
+            "event_count": 1,
+            "last_activity": 1780833119312,
+            "last_decision": {
+              "action": "STALE_DATA",
+              "action_payload": {
+                "data_modifiers": {
+                  "delay_window_minutes": 180,
+                  "freshness": "stale"
+                },
+                "message": "Serving delayed or synthetic data while actor reputation is elevated",
+                "status": "stale_data"
+              },
+              "classification": "BOT",
+              "event_id": "93110c7f-aa11-4f2f-b011-72dc79b6cbf4",
+              "reasons": [
+                "CDP Runtime.enable side-effect detected",
+                "WebRTC and WebGL both disabled",
+                "Default headless screen resolution detected",
+                "Display dimensions are inconsistent with the inferred device family",
+                "All navigator.permissions states denied",
+                "Protected data page opened directly without prior navigation",
+                "Browser fingerprint inconsistency",
+                "IP request burst detected (20 collect calls in the last 60 seconds)"
+              ],
+              "request_key": "7c42d3fef040445baea024222faf2a821759cb418082665cfd3480b2f1c3044a",
+              "risk_profile": {
+                "actor_average": 76,
+                "actor_reputation": 35,
+                "actor_session_count": 13,
+                "aggregate_score": 86,
+                "bot_events": 1,
+                "bot_sessions": 3,
+                "canvas_hash_reuse": 1,
+                "classification": "BOT",
+                "clean_streak": 0,
+                "consecutive_direct_entries": 1,
+                "current_event_classification": "BOT",
+                "direct_entry_penalty": 0,
+                "effective_current_score": 100,
+                "effective_rolling_average": 100,
+                "event_risk": 100,
+                "event_score": 97,
+                "forgiveness_credit": 0,
+                "hard_signal_count": 2,
+                "human_evidence": 0,
+                "human_tab_burst": false,
+                "ip_collect_window_count": 20,
+                "protected_page_entries": 1,
+                "recovery_credit": 0,
+                "repeated_endpoint_hits": 4,
+                "repeated_high_risk": 1,
+                "rolling_average": 100,
+                "rolling_max": 100,
+                "session_risk": 86,
+                "soft_signal_count": 4,
+                "strong_signal_count": 4,
+                "suspicious_events": 1,
+                "suspicious_sessions": 9,
+                "window_size": 1
+              },
+              "score": 86,
+              "temp_block_until": 0,
+              "timestamp": 1780833119322
+            },
+            "latest_action": "STALE_DATA",
+            "latest_classification": "BOT",
+            "latest_page": "/demo/vendors.html",
+            "latest_score": 86,
+            "latest_signals": {
+              "cdp_getter": true,
+              "center_click_streak": 0,
+              "click_position_low_variance": 0,
+              "interaction_delay_ms": 0,
+              "is_first_page": false,
+              "nav_referrer": "",
+              "nav_type": "navigate",
+              "permissions_all_denied": true,
+              "request_gap_ms": 0,
+              "same_referrer_burst_count": 0,
+              "timing_low_variance": 0,
+              "tracked_clicks": 0,
+              "webgl_disabled": true,
+              "webrtc_disabled": true
+            },
+            "max_score": 86,
+            "navigation_history": [
+              "/demo/vendors.html"
+            ],
+            "recent_events": [
+              {
+                "action": "STALE_DATA",
+                "classification": "BOT",
+                "event_id": "93110c7f-aa11-4f2f-b011-72dc79b6cbf4",
+                "features": {
+                  "cdp_getter": 1,
+                  "center_click_automation": 0,
+                  "consistency_mismatch": 1,
+                  "display_mismatch": 1,
+                  "headless_screen": 1,
+                  "human_tab_burst": 0,
+                  "interaction_suspicious": 2,
+                  "nav_anomaly": 1,
+                  "permissions_all_denied": 1,
+                  "protected_page_direct_entry": 1,
+                  "request_gap_anomaly": 1,
+                  "timing_low_variance": 0,
+                  "webrtc_disabled_only": 0,
+                  "webrtc_webgl_dual_disabled": 1
+                },
+                "interaction_delay_ms": 0,
+                "page": "/demo/vendors.html",
+                "request_gap_ms": 0,
+                "score": 86,
+                "timestamp": 1780833119312
+              }
+            ],
+            "risk_profile": {
+              "actor_average": 76,
+              "actor_reputation": 35,
+              "actor_session_count": 13,
+              "aggregate_score": 86,
+              "bot_events": 1,
+              "bot_sessions": 3,
+              "canvas_hash_reuse": 1,
+              "classification": "BOT",
+              "clean_streak": 0,
+              "consecutive_direct_entries": 1,
+              "current_event_classification": "BOT",
+              "direct_entry_penalty": 0,
+              "effective_current_score": 100,
+              "effective_rolling_average": 100,
+              "event_risk": 100,
+              "event_score": 97,
+              "forgiveness_credit": 0,
+              "hard_signal_count": 2,
+              "human_evidence": 0,
+              "human_tab_burst": false,
+              "ip_collect_window_count": 20,
+              "protected_page_entries": 1,
+              "recovery_credit": 0,
+              "repeated_endpoint_hits": 4,
+              "repeated_high_risk": 1,
+              "rolling_average": 100,
+              "rolling_max": 100,
+              "session_risk": 86,
+              "soft_signal_count": 4,
+              "strong_signal_count": 4,
+              "suspicious_events": 1,
+              "suspicious_sessions": 9,
+              "window_size": 1
+            },
+            "session_id": "5fa78785-e08d-4ed6-a71b-ac4b9ac9aad3",
+            "temp_block_until": 0
+          },
+          "ok": true,
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

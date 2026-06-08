@@ -1,0 +1,85 @@
+# Comprehensive Bot Detection Logic & Parameter Documentation
+
+This document provides a detailed explanation of the bot detection parameters, scoring algorithms, and decision logic utilized in this codebase.
+
+---
+
+## 1. Detection Signals (Parameters)
+The system evaluates several categories of signals to assign a risk score to each request.
+
+### A. Structural Signals (Technical Fingerprints)
+These signals identify automated environments (headless browsers, CDP-driven drivers, etc.) via technical leaks.
+
+| Parameter | Type | Explanation | Score Contribution (Raw) |
+| :--- | :--- | :--- | :--- |
+| `cdp_getter` | Hard | Detects calls to `Runtime.enable` from the Chrome DevTools Protocol. This is a definitive sign of automation or a remote debugger. | **+50** (Forced **BOT**) |
+| `headless_screen` | Strong | Detects the standard headless resolution `800x600`. Humans rarely browse with this window size. | **+30** |
+| `webrtc_webgl_dual_disabled` | Strong | Detects if both Media APIs are disabled. Bots often disable these to save CPU/GPU resources or hide device info. | **+30** |
+| `permissions_all_denied` | Strong | Detects if `navigator.permissions` (camera, mic, etc.) are all denied, which is the default for most server-side headless browsers. | **+20** |
+| `display_mismatch` | Soft | Screen dimensions (e.g., 1440x900) inconsistent with inferred device family (e.g., Mobile UA). | **+18** |
+| `consistency_mismatch`| Soft | Fingerprint inconsistencies, such as a Windows User-Agent reporting a Mac-only GPU (Apple Metal). | **+10** |
+
+### B. Behavioral Signals (Interaction Patterns)
+These signals analyze the "humanity" of the interactions (clicks, timing, delays).
+
+| Parameter | Type | Explanation | Score Contribution (Raw) |
+| :--- | :--- | :--- | :--- |
+| `interaction_suspicious` | Behavioral | Analyzes the delay between interaction and telemetry. Value 2 (delay <= 10ms) is near-instant, Value 1 (delay < 50ms) is suspicious. | **+25** (Zero Delay) / **+10** |
+| `center_click_automation`| Behavioral | Detects a streak of clicks (>= 5) targeting the exact center of the viewport, which is common in naive click automation. | **+22** |
+| `request_gap_anomaly` | Network | Detects "Network Cadence" where the time between requests is < 20ms. | **+12** |
+| `timing_low_variance` | Network | Detects abnormally consistent request intervals (robotic rhythm). | **+8** |
+| `nav_anomaly` | Context | Detects Back/Forward activity or direct page loads with missing referrers on pages that should have a flow. | **+5 to +8** |
+
+### C. Contextual Flow Signals
+These analyze the intent of the visitor by observing their navigation graph.
+
+| Parameter | Explanation | Value/Threshold | Result |
+| :--- | :--- | :--- | :--- |
+| `protected_page_direct_entry` | Accessing sensitive pages (Vendors/Pricing) without any prior homepage or platform navigation. | Binary | **+35** Raw Score |
+| `consecutive_direct_entries` | Streak of direct entries to protected pages without intermediate navigation. | $\ge 4$ | **Forced BOT** |
+
+---
+
+## 2. Scoring & Classification Logic
+
+### Step 1: Raw Score Calculation
+The system sums the weights of all triggered signals into a `RawScore`.
+
+### Step 2: Logistic Normalization
+The `RawScore` is converted into a normalized `EventScore` (0-100) using a logistic growth function:
+`EventScore = 100 * (1 - exp(-0.02 * RawScore))`
+This prevents a single outlier from making the classification jump to 100 instantly, while allowing multiple signs to saturate.
+
+### Step 3: Aggregate Score Calculation
+The final classification is based on an **Aggregate Score**, which is a weighted average of three risk pillars:
+1.  **Event Risk (55%)**: The current request's unique features.
+2.  **Session Risk (30%)**: The rolling history of the last 10 requests in this session (looking for repetition).
+3.  **Actor Reputation (15%)**: Historical risk associated with the fingerprint/IP across all sessions.
+
+### Step 4: Final Labels
+| Score Range | Classification |
+| :--- | :--- |
+| **0 - 59** | **HUMAN** |
+| **60 - 79** | **SUSPICIOUS** |
+| **80 - 100** | **BOT** |
+
+---
+
+## 3. Response & Mitigation Actions
+Once classified, the system maps the result to a specific technical action:
+
+| Classification | Action | Detail |
+| :--- | :--- | :--- |
+| **HUMAN** | **ALLOW** | Normal site access. |
+| **SUSPICIOUS** | **DELAY** | Artificially injects a 2-second sleep into the response. |
+| **SUSPICIOUS** (Extended) | **LIMIT_DATA** | Returns anonymized or reduced-precision data for sensitive fields. |
+| **BOT** | **CHALLENGE** | Redirects to a Captcha or Proof-of-Work challenge. |
+| **BOT** (Persistent) | **RATE_LIMIT** | Throttles requests to a low frequency (12 req/min). |
+| **BOT** (Dangerous) | **TEMP_BLOCK** | Returns a 429 for all requests for 15 minutes. |
+| **BOT** (Verified) | **BLOCK** | Returns a 403 Forbidden permanently for this session. |
+
+---
+
+## 4. Systems Summary
+- **Recovery Logic**: If a user exhibits strong human behavior (deep navigation, 3+ pages, natural timing), they gain "Recovery Credits" which reduce their risk score over time, allowing for false-positive correction.
+- **Persistence**: All decisions and raw telemetry are logged to JSON files for research analysis, located in the system data directory.
